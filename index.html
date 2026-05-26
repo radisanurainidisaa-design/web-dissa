@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Siswa TKJ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #fff7fb;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(135deg, #ffd6e7, #d9f4ff);
+      padding: 20px 8%;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #ff5d8f;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #444;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #ff5d8f;
+    }
+
+    section {
+      padding: 80px 8%;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      flex-wrap: wrap;
+      min-height: 90vh;
+    }
+
+    .hero-text {
+      flex: 1;
+    }
+
+    .hero-text h1 {
+      font-size: 3rem;
+      color: #ff5d8f;
+      margin-bottom: 20px;
+    }
+
+    .hero-text p {
+      margin-bottom: 20px;
+      max-width: 600px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background: #ff5d8f;
+      color: white;
+      border-radius: 30px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #ff3d78;
+      transform: translateY(-3px);
+    }
+
+    .hero-image {
+      flex: 1;
+      text-align: center;
+    }
+
+    .hero-image img {
+      width: 320px;
+      max-width: 100%;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0px); }
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-title h2 {
+      font-size: 2.2rem;
+      color: #ff5d8f;
+      margin-bottom: 10px;
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card h3 {
+      color: #ff5d8f;
+      margin-bottom: 10px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery-item {
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .gallery-item p {
+      padding: 15px;
+      text-align: center;
+      font-weight: 500;
+    }
+
+    .contact-box {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      text-align: center;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .contact-box p {
+      margin: 10px 0;
+    }
+
+    footer {
+      background: #ffd6e7;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+
+    .emoji {
+      font-size: 1.5rem;
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+      }
+
+      .hero-text h1 {
+        font-size: 2.3rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">🐻 Portofolio TKJ</div>
+      <ul>
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#tentang">Tentang Saya</a></li>
+        <li><a href="#karya">Galeri Karya</a></li>
+        <li><a href="#magang">Magang</a></li>
+        <li><a href="#sertifikat">Sertifikat</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" id="beranda">
+    <div class="hero-text">
+      <h1>Halo! Saya Siswa TKJ 👋</h1>
+      <p>
+        Selamat datang di website portofolio pribadi saya. Saya adalah siswa SMK jurusan Teknik Komputer dan Jaringan yang suka belajar teknologi, desain website, jaringan komputer, dan dunia IT.
+      </p>
+      <a href="#tentang" class="btn">Kenal Lebih Dekat</a>
+    </div>
+
+    <div class="hero-image">
+      <img src="dissa.jpeg" alt="Boneka Lucu">
+    </div>
+  </section>
+
+  <section id="tentang">
+    <div class="section-title">
+      <h2>Tentang Saya 🧸</h2>
+      <p>Perkenalan singkat tentang diri saya</p>
+    </div>
+
+    <div class="card-container">
+      <div class="card">
+        <h3>Profil</h3>
+        <p>
+          Saya adalah siswa SMK jurusan TKJ yang memiliki minat dalam bidang jaringan komputer, desain web, dan teknologi digital.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Keahlian</h3>
+        <p>
+          Instalasi jaringan, konfigurasi komputer, HTML & CSS, desain sederhana, dan troubleshooting perangkat.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Hobi</h3>
+        <p>
+          Belajar coding, bermain game, mendesain website, dan mencoba teknologi baru.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="karya">
+    <div class="section-title">
+      <h2>Galeri Karya 🎨</h2>
+      <p>Beberapa hasil project dan karya saya</p>
+    </div>
+
+    <div class="gallery">
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop" alt="Website Project">
+        <p>Website Sekolah</p>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?q=80&w=1200&auto=format&fit=crop" alt="Jaringan">
+        <p>Simulasi Jaringan Cisco</p>
+      </div>
+
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop" alt="Coding">
+        <p>Project HTML & CSS</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="magang">
+    <div class="section-title">
+      <h2>Pengalaman Magang 💼</h2>
+      <p>Pengalaman PKL / magang yang pernah saya lakukan</p>
+    </div>
+
+    <div class="card-container">
+      <div class="card">
+        <h3>Teknisi Komputer</h3>
+        <p>
+          Membantu instalasi komputer, memperbaiki perangkat, dan konfigurasi jaringan di tempat magang.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Admin Jaringan</h3>
+        <p>
+          Belajar mengatur koneksi internet, setting router, dan maintenance jaringan kantor.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="sertifikat">
+    <div class="section-title">
+      <h2>Sertifikat 🏅</h2>
+      <p>Sertifikat pelatihan dan kompetensi saya</p>
+    </div>
+
+    <div class="card-container">
+      <div class="card">
+        <h3>Sertifikat Cisco</h3>
+        <p>Pelatihan dasar jaringan komputer dan konfigurasi perangkat Cisco.</p>
+      </div>
+
+      <div class="card">
+        <h3>Workshop Web Design</h3>
+        <p>Pelatihan pembuatan website modern menggunakan HTML dan CSS.</p>
+      </div>
+
+      <div class="card">
+        <h3>Seminar Teknologi</h3>
+        <p>Mengikuti seminar perkembangan teknologi digital dan keamanan jaringan.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <div class="section-title">
+      <h2>Kontak 📬</h2>
+      <p>Hubungi saya melalui informasi berikut</p>
+    </div>
+
+    <div class="contact-box">
+      <p><strong>👤 Nama:</strong> Nama Kamu</p>
+      <p><strong>📧 Email:</strong> emailkamu@gmail.com</p>
+      <p><strong>📱 WhatsApp:</strong> 08xxxxxxxxxx</p>
+      <p><strong>📍 Alamat:</strong> Indonesia</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Portofolio Siswa TKJ 🐰 Dibuat dengan HTML & CSS</p>
+  </footer>
+
+</body>
+</html>
